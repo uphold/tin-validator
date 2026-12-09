@@ -39,12 +39,12 @@
   },
   "devDependencies": {
     "@uphold/github-changelog-generator": "^4.0.2",
-    "@vitest/coverage-v8": "4.0.6",
+    "@vitest/coverage-v8": "4.1.11",
     "eslint": "~9.32.0",
     "eslint-config-uphold": "~6.7.1",
     "@fastify/pre-commit": "2.2.1",
     "release-it": "^19.0.5",
-    "vitest": "4.0.6"
+    "vitest": "4.1.11"
   },
   "engines": {
     "node": ">=20"
