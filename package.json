@@ -44,7 +44,7 @@
     "eslint-config-uphold": "~6.7.1",
     "@fastify/pre-commit": "2.2.1",
     "release-it": "^19.0.5",
-    "vitest": "4.0.6"
+    "vitest": "4.1.11"
   },
   "engines": {
     "node": ">=20"
